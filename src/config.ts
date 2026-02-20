@@ -1,6 +1,6 @@
 export const config = {
     developer: {
-        name: "Rudra",
+        name: "Rudra Shah",
         fullName: "Rudra Shah",
         title: "Full Stack Developer",
         description: "I don’t just design — I build digital dominance. I’m a multidisciplinary creator merging premium aesthetics, AI innovation, and full-stack engineering. From high-end branding, UI/UX, 3D design, and cinematic content to AI automation and intelligent chatbots, I craft experiences that feel elite. My work isn’t about trends — it’s about impact, precision, and authority. I create digital products that make brands look unforgettable and businesses look unstoppable. If you want someone who thinks beyond the obvious and delivers beyond expectations — Let’s build something extraordinary."
@@ -77,7 +77,9 @@ export const config = {
     contact: {
         email: "shahrudra53@gmail.com",
         github: "https://github.com/genius-398",
-        linkedin: "https://www.linkedin.com/in/--shah--rudra--398--/"
+        linkedin: "https://www.linkedin.com/in/--shah--rudra--398--/",
+        twitter: "https://x.com/",
+        instagram: "https://www.instagram.com/"
     },
     skills: {
         develop: {
@@ -94,5 +96,3 @@ export const config = {
         }
     }
 };
-
-
