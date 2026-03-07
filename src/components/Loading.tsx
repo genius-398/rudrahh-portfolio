@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import "./styles/Loading.css";
+import { config } from "../config";
 import { useLoading } from "../context/LoadingProvider";
 
 import Marquee from "react-fast-marquee";
@@ -46,7 +47,7 @@ const Loading = ({ percent }: { percent: number }) => {
     <>
       <div className="loading-header">
         <a href="/#" className="loader-title" data-cursor="disable">
-          Logo
+          {config.developer.name}
         </a>
         <div className={`loaderGame ${clicked && "loader-out"}`}>
           <div className="loaderGame-container">
