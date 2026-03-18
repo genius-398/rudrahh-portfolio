@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import HoverLinks from "./HoverLinks";
+import { config } from "../config";
 import { gsap } from "gsap";
 import Lenis from "lenis";
 import "./styles/Navbar.css";
@@ -67,14 +68,14 @@ const Navbar = () => {
     <>
       <div className="header">
         <a href="/#" className="navbar-title" data-cursor="disable">
-          Logo
+          {config.developer.name}
         </a>
         <a
-          href="mailto:example@mail.com"
+          href={`mailto:${config.contact.email}`}
           className="navbar-connect"
           data-cursor="disable"
         >
-          example@mail.com
+          {config.contact.email}
         </a>
         <ul>
           <li>
