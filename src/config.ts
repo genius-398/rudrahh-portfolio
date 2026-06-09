@@ -77,7 +77,9 @@ export const config = {
     contact: {
         email: "shahrudra53@gmail.com",
         github: "https://github.com/genius-398",
-        linkedin: "https://www.linkedin.com/in/--shah--rudra--398--/"
+        linkedin: "https://www.linkedin.com/in/--shah--rudra--398--/",
+        twitter: "https://x.com",
+        instagram: "https://www.instagram.com"
     },
     skills: {
         develop: {
